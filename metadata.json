@@ -1,0 +1,6 @@
+{
+  "name": "專科護理師智慧排班系統",
+  "description": "具備勞基法校核、AI 建議與跨平台查看功能的護理人員智能排班系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI 排班建議", "勞基法校核", "Excel 匯出", "響應式手機查看"]
+}
